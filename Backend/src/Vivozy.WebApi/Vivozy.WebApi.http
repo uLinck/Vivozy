@@ -1,0 +1,6 @@
+@Vivozy.WebApi_HostAddress = http://localhost:5198
+
+GET {{Vivozy.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
